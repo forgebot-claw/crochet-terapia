@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Crochet-terapia - Crochet artesanal e terapêutico em Lisboa. Amigurumi, peças personalizadas e padrões digitais.">
+    <title>Crochet-terapia | Crochet Artesanal & Terapêutico em Lisboa</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#faf8f5',
+                        cream2: '#f5f0e8',
+                        sage: '#8fae8b',
+                        sage2: '#6b8f71',
+                        terracotta: '#c67c5e',
+                        terracotta2: '#a65d42',
+                        brown: '#5c4033',
+                        brown2: '#8b7355'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        .font-handwritten { font-family: 'Dancing Script', cursive; }
+        .font-display { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+
+<body class="bg-cream text-brown font-sans">
+    
+    <!-- FLOATING WHATSAPP -->
+    <a href="https://wa.me/" target="_blank" class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg hover:shadow-xl transition-all z-50">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- NAV -->
+    <nav class="fixed w-full top-0 z-40 bg-cream/95 backdrop-blur-sm shadow-sm">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="font-handwritten text-3xl text-terracotta">Crochet-terapia</a>
+            <div class="hidden md:flex gap-8 text-sm font-medium">
+                <a href="#sobre" class="hover:text-terracotta transition">Sobre Mim</a>
+                <a href="#trabalhos" class="hover:text-terracotta transition">Trabalhos</a>
+                <a href="#servicos" class="hover:text-terracotta transition">Serviços</a>
+                <a href="#depoimentos" class="hover:text-terracotta transition">Depoimentos</a>
+                <a href="#contacto" class="hover:text-terracotta transition">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="inicio" class="min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=1600&q=80" alt="Crochet" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-b from-cream/90 via-cream/80 to-cream"></div>
+        </div>
+        <div class="relative z-10 text-center px-6 max-w-3xl mx-auto">
+            <p class="font-handwritten text-2xl text-terracotta mb-2">Bem-vinda ao meu mundo de linhas</p>
+            <h1 class="font-display text-5xl md:text-7xl font-bold text-brown mb-6">Crochet como Terapia</h1>
+            <p class="text-brown/70 text-lg md:text-xl mb-10 max-w-2xl mx-auto">Cada ponto é um momento de paz. Cada peça nasce com amor e terapêutica. Transforme linhas em arte e ansiedade em calma.</p>
+            <a href="#trabalhos" class="inline-block bg-terracotta text-white px-8 py-4 rounded-full font-semibold hover:bg-terracotta2 transition shadow-md hover:shadow-lg">Ver os Meus Trabalhos</a>
+        </div>
+    </section>
+
+    <!-- SOBRE MIM -->
+    <section id="sobre" class="py-24 bg-cream2">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Crochet hands" class="rounded-2xl shadow-xl w-full">
+                    <div class="absolute -bottom-6 -right-6 bg-sage text-white p-6 rounded-xl shadow-lg">
+                        <p class="font-handwritten text-3xl">5+ anos</p>
+                        <p class="text-sm">de experiência</p>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="font-display text-4xl font-bold text-brown mb-6">Sobre Mim</h2>
+                    <p class="text-brown/80 mb-4 leading-relaxed">Olá! Chamo-me [NOME] e há mais de 5 anos o crochet tornou-se muito mais do que um hobby — tornou-se a minha terapia.</p>
+                    <p class="text-brown/80 mb-4 leading-relaxed">Comecei a crochettar para lidar com a ansiedade e descobri um mundo mágico de criatividade e calma. Cada peça que crio carrega positifidade, amor e energia boa.</p>
+                    <p class="text-brown/80 mb-6 leading-relaxed">Hoje partilho esta paixão através de peças únicas, Amigurumi feitos à mão e padrões digitais para quem quer aprender. Creo em slowing down, em criar com as mãos e em presentes que aquecem o coração.</p>
+                    <div class="flex gap-4">
+                        <div class="flex items-center gap-2 text-sage">
+                            <span class="text-2xl">💚</span>
+                            <span class="font-medium">100% Artesanal</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-sage">
+                            <span class="text-2xl">🧶</span>
+                            <span class="font-medium">Feito com amor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRABALHOS -->
+    <section id="trabalhos" class="py-24 bg-cream">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <p class="font-handwritten text-2xl text-terracotta mb-2">Portfólio</p>
+                <h2 class="font-display text-4xl font-bold text-brown">Os Meus Trabalhos</h2>
+                <p class="text-brown/60 mt-4 max-w-xl mx-auto">Pequenos amigos feitos à mão, cada um com a sua personalidade única</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Item 1 -->
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-2xl shadow-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Amigurumi" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brown/60 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4">
+                            <span class="text-white font-medium">Amigurumi</span>
+                        </div>
+                    </div>
+                    <h3 class="font-display text-xl font-semibold text-brown">Coelhinho Fofo</h3>
+                    <p class="text-brown/60 text-sm">Amigurumi • Personalizável</p>
+                </div>
+                
+                <!-- Item 2 -->
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-2xl shadow-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?w=500&q=80" alt="Boneco" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brown/60 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4">
+                            <span class="text-white font-medium">Boneco</span>
+                        </div>
+                    </div>
+                    <h3 class="font-display text-xl font-semibold text-brown">Ursinho Macio</h3>
+                    <p class="text-brown/60 text-sm">Amigurumi • Pelúcia</p>
+                </div>
+                
+                <!-- Item 3 -->
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-2xl shadow-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=500&q=80" alt="Crochet" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brown/60 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4">
+                            <span class="text-white font-medium">Decoração</span>
+                        </div>
+                    </div>
+                    <h3 class="font-display text-xl font-semibold text-brown">Manta de Pelos</h3>
+                    <p class="text-brown/60 text-sm">Crochet yarn • Decoração</p>
+                </div>
+                
+                <!-- Item 4 -->
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-2xl shadow-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?w=500&q=80" alt="Personagem" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brown/60 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4">
+                            <span class="text-white font-medium">Personagem</span>
+                        </div>
+                    </div>
+                    <h3 class="font-display text-xl font-semibold text-brown">Personagem Anime</h3>
+                    <p class="text-brown/60 text-sm">Personalizado • Sob encomenda</p>
+                </div>
+                
+                <!-- Item 5 -->
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-2xl shadow-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=500&q=80" alt="Boneca" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brown/60 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4">
+                            <span class="text-white font-medium">Boneca</span>
+                        </div>
+                    </div>
+                    <h3 class="font-display text-xl font-semibold text-brown">Boneca Artesanal</h3>
+                    <p class="text-brown/60 text-sm">Feita à mão • Única</p>
+                </div>
+                
+                <!-- Item 6 -->
+                <div class="group">
+                    <div class="relative overflow-hidden rounded-2xl shadow-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=500&q=80" alt="Acessório" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brown/60 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4">
+                            <span class="text-white font-medium">Acessório</span>
+                        </div>
+                    </div>
+                    <h3 class="font-display text-xl font-semibold text-brown">Bordado Personalizado</h3>
+                    <p class="text-brown/60 text-sm">Capas • Sacos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="py-24 bg-cream2">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <p class="font-handwritten text-2xl text-terracotta mb-2">O que faço</p>
+                <h2 class="font-display text-4xl font-bold text-brown">Serviços</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Custom Pieces -->
+                <div class="bg-cream p-8 rounded-2xl shadow-lg hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-sage/20 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-3xl">🧶</span>
+                    </div>
+                    <h3 class="font-display text-2xl font-bold text-brown mb-4">Peças Personalizadas</h3>
+                    <p class="text-brown/70 mb-6">Criação de peças únicas feitas à mão, exactamente como imagines. Perfeito para presentes especiais, decoração ou recolha.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3 text-brown/80">
+                            <span class="w-2 h-2 bg-sage rounded-full"></span>
+                            Amigurumi personalizados
+                        </li>
+                        <li class="flex items-center gap-3 text-brown/80">
+                            <span class="w-2 h-2 bg-sage rounded-full"></span>
+                            Bonecas e bonecos
+                        </li>
+                        <li class="flex items-center gap-3 text-brown/80">
+                            <span class="w-2 h-2 bg-sage rounded-full"></span>
+                            Mantas e cobertores
+                        </li>
+                        <li class="flex items-center gap-3 text-brown/80">
+                            <span class="w-2 h-2 bg-sage rounded-full"></span>
+                            Decoração de interiores
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="inline-block w-full text-center bg-sage text-white px-6 py-3 rounded-full font-semibold hover:bg-sage2 transition">Pedir Orçamento</a>
+                </div>
+                
+                <!-- Digital Patterns -->
+                <div class="bg-cream p-8 rounded-2xl shadow-lg hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-terracotta/20 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-3xl">📄</span>
+                    </div>
+                    <h3 class="font-display text-2xl font-bold text-brown mb-4">Padrões Digitais</h3>
+                    <p class="text-brown/70 mb-6">PDFs detalhados com instruções passo a passo para tu mesma criares as tuas peças. Inclui fotos e explicações claras.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3 text-brown/80">
+                            <span class="w-2 h-2 bg-terracotta rounded-full"></span>
+                            Padrões para principiantes
+                        </li>
+                        <li class="flex items-center gap-3 text-brown/80">
+                            <span class="w-2 h-2 bg-terracotta rounded-full"></span>
+                            Tutoriais em vídeo
+                        </li>
+                        <li class="flex items-center gap-3 text-brown/80">
+                            <span class="w-2 h-2 bg-terracotta rounded-full"></span>
+                            Kits de crochê
+                        </li>
+                        <li class="flex items-center gap-3 text-brown/80">
+                            <span class="w-2 h-2 bg-terracotta rounded-full"></span>
+                            Acesso para sempre
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="inline-block w-full text-center bg-terracotta text-white px-6 py-3 rounded-full font-semibold hover:bg-terracotta2 transition">Ver Catálogo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos" class="py-24 bg-sage">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <p class="font-handwritten text-2xl text-cream mb-2">O que dizem</p>
+                <h2 class="font-display text-4xl font-bold text-cream">Depoimentos</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-cream p-8 rounded-2xl">
+                    <div class="flex gap-1 mb-4">
+                        <span class="text-terracotta">★</span><span class="text-terracotta">★</span><span class="text-terracotta">★</span><span class="text-terracotta">★</span><span class="text-terracotta">★</span>
+                    </div>
+                    <p class="text-brown/80 mb-6 italic">"O coelhinho que encomendei para a minha filha éLindíssimo! Feito com tanto carinho e atenção aos detalhes. Ela adorou e não larga o boneco!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-sage/30 rounded-full flex items-center justify-center font-bold text-sage">M</div>
+                        <div>
+                            <p class="font-semibold text-brown">Maria Santos</p>
+                            <p class="text-sm text-brown/60">Lisboa</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-cream p-8 rounded-2xl">
+                    <div class="flex gap-1 mb-4">
+                        <span class="text-terracotta">★</span><span class="text-terracotta">★</span><span class="text-terracotta">★</span><span class="text-terracotta">★</span><span class="text-terracotta">★</span>
+                    </div>
+                    <p class="text-brown/80 mb-6 italic">"Adorei o padrão digital! Muito bem explicado, mesmo para quem está a começar como eu. Já fiz 3 pechinhas e todas ficaram giro."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-sage/30 rounded justify-center font-bold-full flex items-center text-sage">A</div>
+                        <div>
+                            <p class="font-semibold text-brown">Ana Rodrigues</p>
+                            <p class="text-sm text-brown/60">Oeiras</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-cream p-8 rounded-2xl">
+                    <div class="flex gap-1 mb-4">
+                        <span class="text-terracotta">★</span><span class="text-terracotta">★</span><span class="text-terracotta">★</span><span class="text-terracotta">★</span><span class="text-terracotta">★</span>
+                    </div>
+                    <p class="text-brown/80 mb-6 italic">"Encomendei uma manta personalizada e superou as expectativas. O atendimento foi impecável e a peça ficou Lindíssima. Recomendo!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-sage/30 rounded-full flex items-center justify-center font-bold text-sage">C</div>
+                        <div>
+                            <p class="font-semibold text-brown">Carlos Mendes</p>
+                            <p class="text-sm text-brown/60">Cascais</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="py-24 bg-cream">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <p class="font-handwritten text-2xl text-terracotta mb-2">Fala comigo</p>
+                <h2 class="font-display text-4xl font-bold text-brown">Contacto</h2>
+                <p class="text-brown/60 mt-4">Tens alguma pergunta ou queres fazer uma encomenda? Manda-me uma mensagem!</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- WhatsApp -->
+                <div class="bg-green-500 p-8 rounded-2xl text-white text-center">
+                    <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    </div>
+                    <h3 class="font-display text-2xl mb-4">Fala comigo no WhatsApp</h3>
+                    <p class="mb-6 opacity-90">Respondo rapidamente! Consulta-me sobre encomendas, padrões ou simplesmente para trocar ideias.</p>
+                    <a href="https://wa.me/" target="_blank" class="inline-block bg-white text-green-500 px-8 py-3 rounded-full font-semibold hover:bg-green-50 transition">Enviar Mensagem</a>
+                </div>
+                
+                <!-- Form -->
+                <div class="bg-cream2 p-8 rounded-2xl shadow-lg">
+                    <h3 class="font-display text-xl font-bold text-brown mb-6">Ou envia um email</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-brown mb-2">Nome</label>
+                            <input type="text" placeholder="O teu nome" class="w-full px-4 py-3 rounded-lg border border-sage/30 focus:border-sage focus:ring-2 focus:ring-sage/20 outline-none transition bg-white">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-brown mb-2">Email</label>
+                            <input type="email" placeholder="teu@email.com" class="w-full px-4 py-3 rounded-lg border border-sage/30 focus:border-sage focus:ring-2 focus:ring-sage/20 outline-none transition bg-white">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-brown mb-2">Mensagem</label>
+                            <textarea rows="4" placeholder="O que gostarias de saber?" class="w-full px-4 py-3 rounded-lg border border-sage/30 focus:border-sage focus:ring-2 focus:ring-sage/20 outline-none transition bg-white"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-terracotta text-white py-3 rounded-lg font-semibold hover:bg-terracotta2 transition">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brown2 py-12 text-center text-cream/80">
+        <div class="max-w-6xl mx-auto px-6">
+            <p class="font-handwritten text-3xl text-cream mb-4">Crochet-terapia</p>
+            <div class="flex justify-center gap-6 mb-6">
+                <a href="https://instagram.com/" target="_blank" class="hover:text-white transition">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </a>
+            </div>
+            <p class="text-sm">&copy; 2026 Crochet-terapia. Todos os direitos reservados.</p>
+            <p class="text-xs mt-2 opacity-60">Criado com 💚 e muito crochet</p>
+        </div>
+    </footer>
+</body>
+</html>
